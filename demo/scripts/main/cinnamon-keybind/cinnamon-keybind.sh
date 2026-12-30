@@ -104,6 +104,10 @@ mod_cinnamon_config_for_keybind_main () {
 
 	gsettings set org.cinnamon.desktop.keybindings.wm switch-to-workspace-down "['<Super>Tab', '<Super>Down', '<Control><Alt>Down']"
 
+	#gsettings set org.cinnamon.desktop.keybindings.wm toggle-workspace-selection "['<Super>grave', '<Super>Up']"
+
+	#gsettings set org.cinnamon.desktop.keybindings.wm toggle-window-selection "['<Super>Tab', '<Super>Down']"
+
 
 	##
 	## ## Window / Tiling Move

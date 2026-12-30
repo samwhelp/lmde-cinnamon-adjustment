@@ -82,40 +82,44 @@ mod_cinnamon_config_for_keybind_main () {
 	## ## Window / Switch
 	##
 
-	gsettings set org.cinnamon.desktop.keybindings.wm switch-windows-backward "['<Super>a']"
+	gsettings set org.cinnamon.desktop.keybindings.wm switch-windows-backward "['<Super>a', '<Super>Left']"
 
-	gsettings set org.cinnamon.desktop.keybindings.wm switch-windows "['<Super>s']"
+	gsettings set org.cinnamon.desktop.keybindings.wm switch-windows "['<Super>s', '<Super>Right']"
 
 
 	##
 	## ## Workspace / Switch
 	##
 
-	gsettings set org.cinnamon.desktop.keybindings.wm switch-to-workspace-left  "['<Alt>a', '<Control><Alt>Left']"
+	gsettings set org.cinnamon.desktop.keybindings.wm switch-to-workspace-left "['<Alt>a', '<Control><Alt>Left']"
 
-	gsettings set org.cinnamon.desktop.keybindings.wm switch-to-workspace-right  "['<Alt>s', '<Control><Alt>Right']"
+	gsettings set org.cinnamon.desktop.keybindings.wm switch-to-workspace-right "['<Alt>s', '<Control><Alt>Right']"
 
 
 	##
 	## ## Overview / Switch
 	##
 
-	gsettings set org.cinnamon.desktop.keybindings.wm switch-to-workspace-up "['<Super>grave', '<Control><Alt>Up']"
+	gsettings set org.cinnamon.desktop.keybindings.wm switch-to-workspace-up "['<Super>grave', '<Super>Up', '<Control><Alt>Up']"
 
-	gsettings set org.cinnamon.desktop.keybindings.wm switch-to-workspace-down "['<Super>Tab', '<Control><Alt>Down']"
+	gsettings set org.cinnamon.desktop.keybindings.wm switch-to-workspace-down "['<Super>Tab', '<Super>Down', '<Control><Alt>Down']"
+
+	#gsettings set org.cinnamon.desktop.keybindings.wm toggle-workspace-selection "['<Super>grave', '<Super>Up']"
+
+	#gsettings set org.cinnamon.desktop.keybindings.wm toggle-window-selection "['<Super>Tab', '<Super>Down']"
 
 
 	##
 	## ## Window / Tiling Move
 	##
 
-	gsettings set org.cinnamon.desktop.keybindings.wm push-tile-down "['<Super>Down']"
+	gsettings set org.cinnamon.desktop.keybindings.wm push-tile-down "['<Control><Super>Down']"
 
-	gsettings set org.cinnamon.desktop.keybindings.wm push-tile-left "['<Super>Left']"
+	gsettings set org.cinnamon.desktop.keybindings.wm push-tile-left "['<Control><Super>Left']"
 
-	gsettings set org.cinnamon.desktop.keybindings.wm push-tile-right "['<Super>Right']"
+	gsettings set org.cinnamon.desktop.keybindings.wm push-tile-right "['<Control><Super>Right']"
 
-	gsettings set org.cinnamon.desktop.keybindings.wm push-tile-up "['<Super>Up']"
+	gsettings set org.cinnamon.desktop.keybindings.wm push-tile-up "['<Control><Super>Up']"
 
 
 	##
