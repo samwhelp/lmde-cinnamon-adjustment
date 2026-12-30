@@ -60,6 +60,8 @@ mod_cinnamon_config_for_keybind_main () {
 
 	gsettings set org.cinnamon.desktop.keybindings show-desklets "[]"
 
+	gsettings set org.cinnamon.muffin.wayland.keybindings restore-shortcuts "['<Super><Alt>Escape']"
+
 
 	##
 	## ## Window
